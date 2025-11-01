@@ -1,0 +1,19 @@
+{
+  "_source": "llm",
+  "findings": [
+    {
+      "id": "string",
+      "severity": "low",
+      "file": "main.c",
+      "line": 1,
+      "label": "string",
+      "message": "string"
+    }
+  ],
+  "patches": [
+    {
+      "file": "main.c",
+      "diff": "--- /dev/null\n+++ b/main.c\n@@ -0,0 +1,8 @@\n#include<stdio.h>\n+\n+int main(void)\n+{\n+    int *p=9;\n+    printf(\"%d\", p);\n+    return 0;\n+}\n"
+    }
+  ]
+}
